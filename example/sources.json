@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "municipality": {"id": "example-town", "name": "Vila Exemplo / Example Town / Villa Ejemplo — fictional"},
+  "sources": [
+    {
+      "id": "library", "language": "pt", "title": "Biblioteca fictícia",
+      "url": "https://example.org/municipal-demo/library", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": "2030-01-01",
+      "text": "Exemplo fictício: a biblioteca abre na terça e na quinta. Esta frase não descreve um serviço real."
+    },
+    {
+      "id": "library", "language": "en", "title": "Fictional library",
+      "url": "https://example.org/municipal-demo/library", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": "2030-01-01",
+      "text": "Fictional example: the library opens on Tuesday and Thursday. This sentence does not describe a real service."
+    },
+    {
+      "id": "library", "language": "es", "title": "Biblioteca ficticia",
+      "url": "https://example.org/municipal-demo/library", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": "2030-01-01",
+      "text": "Ejemplo ficticio: la biblioteca abre el martes y el jueves. Esta frase no describe un servicio real."
+    },
+    {
+      "id": "recycling", "language": "pt", "title": "Guia fictício de reciclagem",
+      "url": "https://example.org/municipal-demo/recycling", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": null,
+      "text": "Exemplo fictício: o guia de reciclagem orienta separar papel e vidro. Consulte sempre orientações reais do seu município."
+    },
+    {
+      "id": "recycling", "language": "en", "title": "Fictional recycling guide",
+      "url": "https://example.org/municipal-demo/recycling", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": null,
+      "text": "Fictional example: the recycling guide suggests separating paper and glass. Always check real guidance from your municipality."
+    },
+    {
+      "id": "recycling", "language": "es", "title": "Guía ficticia de reciclaje",
+      "url": "https://example.org/municipal-demo/recycling", "revision": "demo-1",
+      "reviewedAt": "2026-01-01", "validFrom": "2026-01-01", "validUntil": null,
+      "text": "Ejemplo ficticio: la guía de reciclaje sugiere separar papel y vidrio. Consulte siempre las orientaciones reales de su municipio."
+    }
+  ]
+}
